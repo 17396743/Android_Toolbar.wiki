@@ -1,6 +1,8 @@
 # Toolbar简介
 Toolbar 是 Android 5.0 推出的一个 Material Design 风格的导航控件 ,用来取代之前的 Actionbar 。与 Actionbar 相比，Toolbar 明显要灵活的多。它不像 Actionbar 一样，一定要固定在Activity的顶部，而是可以放到界面的任意位置；
 
+博客园：[点击跳转](https://www.cnblogs.com/Hason/p/14510846.html)
+
 # Toolbar使用
 首先我们来看一下Toolbar的效果：
 
